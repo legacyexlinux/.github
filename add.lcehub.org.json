@@ -1,0 +1,8 @@
+{
+  "id": "legacyex",
+  "name": "LegacyEX Linux",
+  "developer": "Xymifun",
+  "icon": "https://github.com/legacyexpc.png",
+  "download": "https://github.com/6finality/LegacyEX_Linux/releases/latest/download/MinecraftLegacyEX-PC-linux.tar.gz ",
+  "sourcecode": "https://github.com/Xymifun/LegacyEX-PC"
+}
